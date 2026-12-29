@@ -1,7 +1,9 @@
 #ifndef TVC_ICD_BRIDGE_H
 #define TVC_ICD_BRIDGE_H
 
+#ifndef ARDUINO_HOST_MOCK
 #include <Arduino.h>
+#endif
 
 // Emits a single NDJSON packet compliant with campus-telemetry-daq ICD v1.0
 inline void emit_icd_v1_packet(
@@ -20,3 +22,4 @@ inline void emit_icd_v1_packet(
 }
 
 #endif
+
