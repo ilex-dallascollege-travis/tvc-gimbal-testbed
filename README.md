@@ -9,3 +9,8 @@ Machined 6061-T6 aluminum 2-axis Thrust Vector Control (TVC) gimbal testbed driv
 
 ## Simulated Disturbance Rejection Baseline
 ![TVC Simulated Step Response](sim/tvc_sim_step_response.png)
+
+## Mechanical Blueprint & CAM Geometry (6061-T6)
+Nested 2-axis gimbal rings machined from a single `5" x 5" x 0.500"` 6061-T6 aluminum plate (`±0.10 mm` tolerance, `±15°` mechanical clearance). Includes 1:1 millimeter CAM DXF (`cad/tvc_gimbal_2d_cam.dxf`) ready for Fusion 360 / Mastercam extrusion and toolpathing.
+
+![2-Axis TVC Gimbal Blueprint](cad/tvc_gimbal_blueprint.png)
